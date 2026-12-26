@@ -1,5 +1,7 @@
 # Crypto Support Playbook
 
+![Crypto support, written step by step](story-crypto-support.png)
+
 Written-first checklists for helping people with wallets, exchanges, and transactions — calmly, safely, and with every step documented.
 
 ## Golden rules
